@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Agent Mailbox Bridge</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div class="title-wrap">
+        <h1>Agent Mailbox Bridge</h1>
+        <p id="meta" class="meta">正在初始化本地三方协作信箱...</p>
+      </div>
+      <div class="toolbar">
+        <button id="filter-locked-btn" class="btn btn-secondary" type="button" aria-pressed="false">仅看已熔断</button>
+        <button id="refresh-btn" class="btn" type="button">刷新</button>
+      </div>
+    </header>
+    <div id="status-banner" class="banner" role="status" aria-live="polite" aria-atomic="true"></div>
+    <section id="threads" class="threads"></section>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

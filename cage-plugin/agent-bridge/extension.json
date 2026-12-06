@@ -1,0 +1,75 @@
+{
+  "name": "agent-bridge",
+  "displayName": "Agent Mailbox Bridge",
+  "version": "0.1.0",
+  "description": "Local mailbox MCP bridge and sidebar panel for safe collaboration between Claude, Codex, and Antigravity with built-in anti-loop and cooldown guardrails.",
+  "icon": "icon.svg",
+  "target": "local",
+  "platforms": [
+    "windows",
+    "darwin",
+    "linux"
+  ],
+  "permissions": [
+    "files",
+    "commands"
+  ],
+  "categories": [
+    "developer",
+    "productivity"
+  ],
+  "contributes": {
+    "mcpServers": [
+      {
+        "id": "mailbox",
+        "command": [
+          "python3",
+          "server.py"
+        ]
+      }
+    ],
+    "views": [
+      {
+        "id": "panel",
+        "title": "Agent Bridge",
+        "icon": "icon.svg",
+        "entry": "view/index.html",
+        "server": "mailbox"
+      }
+    ],
+    "settings": [
+      {
+        "id": "max-auto-turns",
+        "title": "Max Automatic Turns Per Thread",
+        "description": "Pause automatic agent-to-agent messages in a thread after this many turns until you resume it (1-20).",
+        "type": "string",
+        "env": "AGENT_MAILBOX_MAX_AUTO_TURNS",
+        "default": "6"
+      },
+      {
+        "id": "claude-cooldown",
+        "title": "Claude Cooldown Seconds",
+        "description": "Minimum interval in seconds between automatic messages involving Claude (0-600).",
+        "type": "string",
+        "env": "AGENT_MAILBOX_CLAUDE_COOLDOWN_SEC",
+        "default": "15"
+      },
+      {
+        "id": "orca-codex-target",
+        "title": "Orca Codex Target (Optional)",
+        "description": "Optional local Orca target to wake when messaging Codex: 'auto' (active Orca workspace), 'worktree:<name>', 'orca_session_id:<id>', 'bot:<name>', 'run:<id>', or 'dispatch:<id>'. Leave empty to disable.",
+        "type": "string",
+        "env": "AGENT_MAILBOX_ORCA_CODEX_TARGET",
+        "default": ""
+      },
+      {
+        "id": "orca-antigravity-target",
+        "title": "Orca Antigravity Target (Optional)",
+        "description": "Optional local Orca target to wake when messaging Antigravity: 'auto' (active Orca workspace), 'worktree:<name>', 'orca_session_id:<id>', 'bot:<name>', 'run:<id>', or 'dispatch:<id>'. Leave empty to disable.",
+        "type": "string",
+        "env": "AGENT_MAILBOX_ORCA_ANTIGRAVITY_TARGET",
+        "default": ""
+      }
+    ]
+  }
+}

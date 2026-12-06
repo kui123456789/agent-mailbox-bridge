@@ -1,0 +1,62 @@
+{
+  "zh-CN": {
+    "displayName": "三方协作信箱桥",
+    "description": "面向 Claude、Codex 与 Antigravity 的本地 SQLite 协作信箱 MCP 桥与侧栏面板，内置自动轮次上限、冷却保护与人工放行机制。"
+  },
+  "zh-TW": {
+    "displayName": "三方協作信箱橋",
+    "description": "面向 Claude、Codex 與 Antigravity 的本機 SQLite 協作信箱 MCP 橋與側欄面板，內建自動輪次上限、冷卻保護與人工放行機制。"
+  },
+  "ru": {
+    "displayName": "Мост почтового ящика агентов",
+    "description": "Локальный MCP-мост и боковая панель на базе SQLite для безопасного взаимодействия Claude, Codex и Antigravity с ограничением числа автоматических раундов и паузой охлаждения."
+  },
+  "ar": {
+    "displayName": "جسر صندوق بريد الوكلاء",
+    "description": "جسر MCP محلي ولوحة جانبية تعتمد على SQLite للتعاون الآمن بين Claude وCodex وAntigravity مع حد للدورات التلقائية وفترة تهدئة واستئناف يدوي."
+  },
+  "fa": {
+    "displayName": "پل صندوق پیام عامل‌ها",
+    "description": "پل محلی MCP و پنل کناری مبتنی بر SQLite برای همکاری ایمن میان Claude، Codex و Antigravity با محدودیت دورهای خودکار، فاصله انتظار و ادامه دستی."
+  },
+  "ko": {
+    "displayName": "에이전트 메일박스 브리지",
+    "description": "자동 턴 제한, 쿨다운 보호, 수동 재개 기능을 갖춘 Claude, Codex, Antigravity 간 로컬 SQLite 협업 메일박스 MCP 브리지 및 사이드바 패널입니다."
+  },
+  "es": {
+    "displayName": "Puente de buzón de agentes",
+    "description": "Puente MCP local y panel lateral sobre SQLite para la colaboración segura entre Claude, Codex y Antigravity con límite de turnos automáticos, enfriamiento y reanudación manual."
+  },
+  "my": {
+    "displayName": "Agent Mailbox Bridge",
+    "description": "အလိုအလျောက် အလှည့်ကန့်သတ်ချက်၊ စောင့်ဆိုင်းချိန်ကာကွယ်မှုနှင့် လူကိုယ်တိုင်ပြန်ဖွင့်နိုင်သော စနစ်ပါဝင်သည့် Claude၊ Codex နှင့် Antigravity တို့အတွက် ဒေသတွင်း SQLite ပူးပေါင်းဆောင်ရွက်မှု MCP ပေါင်းကူးနှင့် ဘေးဘက်ပန်နယ်။"
+  },
+  "be": {
+    "displayName": "Мост паштовай скрыні агентаў",
+    "description": "Лакальны MCP-мост і бакавая панэль на SQLite для бяспечнага ўзаемадзеяння Claude, Codex і Antigravity з абмежаваннем аўтаматычных раўндаў і паўзай астуджэння."
+  },
+  "ps": {
+    "displayName": "د اجنټانو د پیغام صندوق پل",
+    "description": "د Claude، Codex او Antigravity ترمنځ د خوندي همکارۍ لپاره پر SQLite ولاړ محلي MCP پل او اړخیزه پینل، چې د اتومات پړاوونو حد، دمه او لاسي دوام لري."
+  },
+  "prs": {
+    "displayName": "پل صندوق پیام عامل‌ها",
+    "description": "پل محلی MCP و پنل کناری مبتنی بر SQLite برای همکاری امن میان Claude، Codex و Antigravity با محدودیت دورهای خودکار، وقفه انتظار و ادامه دستی."
+  },
+  "am": {
+    "displayName": "የኤጀንት መልእክት ሳጥን ድልድይ",
+    "description": "በClaude፣ Codex እና Antigravity መካከል ደህንነቱ የተጠበቀ ትብብር ለማድረግ የራስ-ሰር ዙር ገደብ፣ የማረፊያ ጊዜ እና በእጅ ማስቀጠል ያለው አካባቢያዊ SQLite MCP ድልድይ እና የጎን ፓነል።"
+  },
+  "so": {
+    "displayName": "Buundada Sanduuqa Wakiillada",
+    "description": "Buundo MCP oo maxalli ah iyo shaashad dhinac ah oo ku dhisan SQLite oo loogu talagalay iskaashiga ammaan ah ee Claude, Codex, iyo Antigravity iyadoo leh xadka wareegyada tooska ah iyo dib u bilaabid gacanta ah."
+  },
+  "ti": {
+    "displayName": "ድልድል ሳጹን መልእኽቲ ኤጀንታት",
+    "description": "ኣብ መንጎ Claude፣ Codex ከምኡውን Antigravity ውሑስ ምትሕብባር ንምግባር ናይ ርእሰ-መስርሕ ዙር ገደብን ናይ ምዕራፍ ግዜን ዘለዎ ከባብያዊ SQLite MCP ድልድልን ናይ ጎኒ ፓነልን።"
+  },
+  "fr": {
+    "displayName": "Passerelle de messagerie d'agents",
+    "description": "Passerelle MCP locale et panneau latéral basés sur SQLite pour une collaboration sûre entre Claude, Codex et Antigravity avec limite de tours automatiques, temps de pause et reprise manuelle."
+  }
+}
